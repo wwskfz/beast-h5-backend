@@ -1,0 +1,1777 @@
+{
+  "version": "V20",
+  "updatedAt": "2026-05-15",
+  "metadata": {
+    "totalQuestions": 53,
+    "backgroundQuestions": 5,
+    "coreQuestions": 33,
+    "aiCollaborationQuestions": 8,
+    "behaviorQuestions": 3,
+    "growthQuestions": 4,
+    "quickVersionQuestions": 32,
+    "fullVersionQuestions": 53
+  },
+  "dimensions": [
+    {
+      "key": "alertness",
+      "label": "机会警觉",
+      "color": "#FF6B35",
+      "maxScore": 40,
+      "subDimensions": [
+        "被动注意",
+        "主动扫描",
+        "信号过滤",
+        "网络信号捕捉"
+      ]
+    },
+    {
+      "key": "pattern",
+      "label": "模式识别",
+      "color": "#00D4FF",
+      "maxScore": 35,
+      "subDimensions": [
+        "传统规律识别",
+        "数字规律识别",
+        "虚假模式识别"
+      ]
+    },
+    {
+      "key": "intuition",
+      "label": "直觉决策",
+      "color": "#FFD700",
+      "maxScore": 30,
+      "subDimensions": [
+        "直觉输出",
+        "系统校准",
+        "直觉偏差识别"
+      ]
+    },
+    {
+      "key": "risk",
+      "label": "风险智慧",
+      "color": "#00C853",
+      "maxScore": 30,
+      "subDimensions": [
+        "常规风险评估",
+        "极端风险应对",
+        "风险定价能力"
+      ]
+    },
+    {
+      "key": "insight",
+      "label": "商业洞察",
+      "color": "#FF4081",
+      "maxScore": 30,
+      "subDimensions": [
+        "传统需求洞察",
+        "数字需求洞察",
+        "需求演化预判"
+      ]
+    },
+    {
+      "key": "aiCollaboration",
+      "label": "人机协同",
+      "color": "#9C27B0",
+      "maxScore": 40,
+      "subDimensions": [
+        "数据素养",
+        "AI协同能力",
+        "算法洞察",
+        "人机冲突处理"
+      ]
+    },
+    {
+      "key": "behavior",
+      "label": "行为结果",
+      "color": "#795548",
+      "maxScore": 15,
+      "subDimensions": [
+        "机会识别行为",
+        "风险承担行为",
+        "直觉决策行为"
+      ]
+    },
+    {
+      "key": "growth",
+      "label": "动态发展",
+      "color": "#607D8B",
+      "maxScore": 20,
+      "subDimensions": [
+        "学习敏捷性",
+        "反馈整合",
+        "经验沉淀",
+        "成长型思维"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "layer": "background",
+      "dimension": "background",
+      "subDimension": "创业/商业经验年限",
+      "questionType": "背景信息",
+      "content": "你的全职创业或商业运营经验（含副业经营）为：",
+      "options": [
+        {
+          "key": "A",
+          "text": "1年以下",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "1-3年",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "3-7年",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "7年以上",
+          "score": 0
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 2,
+      "layer": "background",
+      "dimension": "background",
+      "subDimension": "行业经验广度",
+      "questionType": "背景信息",
+      "content": "你深度从事过的行业数量（含全职工作和创业）为：",
+      "options": [
+        {
+          "key": "A",
+          "text": "1个",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "2个",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "3-4个",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "5个以上",
+          "score": 0
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 3,
+      "layer": "background",
+      "dimension": "background",
+      "subDimension": "商业决策经验",
+      "questionType": "背景信息",
+      "content": "你主导过涉及较大投入（资金/时间/团队）的商业决策：",
+      "options": [
+        {
+          "key": "A",
+          "text": "无",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "1-2次",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "3-5次",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "5次以上",
+          "score": 0
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 4,
+      "layer": "background",
+      "dimension": "background",
+      "subDimension": "行业领域",
+      "questionType": "背景信息",
+      "content": "你目前主要关注或从事的行业领域是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "消费与服务（零售、餐饮、酒店、旅游、美容、生活服务等）",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "科技与互联网（互联网、软件、AI、电商、游戏等）",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "制造与供应链（制造、建筑、物流、能源、原材料等）",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "金融与投资（银行、证券、保险、基金、投资等）",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "大健康与教育（医疗、养老、教育、培训等）",
+          "score": 0
+        },
+        {
+          "key": "F",
+          "text": "其他行业（农业、文化传媒、房地产等）",
+          "score": 0
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 5,
+      "layer": "background",
+      "dimension": "background",
+      "subDimension": "项目落地经验",
+      "questionType": "背景信息",
+      "content": "你是否有成功落地并产生实际收益的商业项目（包括副业或兼职项目）？",
+      "options": [
+        {
+          "key": "A",
+          "text": "有，项目已盈利或获得融资",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "有，项目正在运营中，尚未盈利",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "有，但项目已终止",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "无，但有明确的商业计划",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "无，目前处于探索阶段",
+          "score": 0
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 6,
+      "layer": "core",
+      "dimension": "alertness",
+      "subDimension": "被动注意",
+      "questionType": "choice",
+      "content": "你在朋友聚会时听到有人抱怨某个行业的痛点，你的反应是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "觉得这确实是个问题，不了了之",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "简单了解一下，但不深入思考",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "深入了解细节，思考是否有解决办法",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "立刻想到可能的商业模式和机会",
+          "score": 5
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 7,
+      "layer": "core",
+      "dimension": "alertness",
+      "subDimension": "被动注意",
+      "questionType": "choice",
+      "content": "当你刷到一条与你当前行业不直接相关的政策或行业动态新闻时，你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "直接跳过，与我无关",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "读一下标题，了解大概内容",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "快速浏览，看看是否与我的行业有间接关联",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "认真阅读并思考可能带来的商业影响",
+          "score": 5
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 8,
+      "layer": "core",
+      "dimension": "alertness",
+      "subDimension": "主动扫描",
+      "questionType": "choice",
+      "content": "当你听到一个新的商业模式或行业趋势时，你的第一反应是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "听听就算了",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "觉得有意思，但不会深入研究",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "会去搜索相关信息，了解更多细节",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "会主动找业内人士交流，探讨可能性",
+          "score": 5
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 9,
+      "layer": "core",
+      "dimension": "alertness",
+      "subDimension": "主动扫描",
+      "questionType": "choice",
+      "content": "你主动订阅或关注的商业/行业信息源数量（公众号、媒体、专栏等）是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "0-2个",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "3-5个",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "6-10个",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "10个以上",
+          "score": 5
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 10,
+      "layer": "core",
+      "dimension": "alertness",
+      "subDimension": "信号过滤",
+      "questionType": "choice",
+      "content": "你每天花在浏览商业信息上的时间大约是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "超过3小时，几乎所有热点都关注",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "1-3小时，关注主要行业动态",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "30分钟-1小时，只看核心信息",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "少于30分钟，几乎不关注",
+          "score": 1
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 11,
+      "layer": "core",
+      "dimension": "alertness",
+      "subDimension": "信号过滤",
+      "questionType": "choice",
+      "content": "你同时收到了三条信息：①某行业头部公司宣布裁员30% ②你关注的创业博主说“明年短视频将彻底取代图文” ③行业协会发布的季度数据报告。你只有30分钟时间，你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "三条都快速扫一遍，大概知道在说什么",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "先看行业协会的数据报告，其他两条晚点再看",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "先看博主的判断，他的信息通常更有前瞻性",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "三条都认真看，花的时间超过30分钟也没关系",
+          "score": 1
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 12,
+      "layer": "core",
+      "dimension": "alertness",
+      "subDimension": "网络信号捕捉",
+      "questionType": "choice",
+      "content": "回顾过去6个月，你从朋友或行业圈子里获得过有价值的商业信息吗？",
+      "options": [
+        {
+          "key": "A",
+          "text": "从来没有",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "偶尔有1-2次",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "每月至少有1-2次",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "经常能从圈子里获得有价值的线索",
+          "score": 5
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 13,
+      "layer": "core",
+      "dimension": "alertness",
+      "subDimension": "网络信号捕捉",
+      "questionType": "choice",
+      "content": "你会主动向不同行业的朋友打听他们行业的最新动态吗？",
+      "options": [
+        {
+          "key": "A",
+          "text": "从来不会",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "偶尔会，聊天时顺便问",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "经常会，专门找机会了解",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "有固定的跨行业交流圈子，定期交换信息",
+          "score": 5
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 14,
+      "layer": "core",
+      "dimension": "pattern",
+      "subDimension": "传统规律识别",
+      "questionType": "choice",
+      "content": "某AI工具推出“按次付费+会员订阅”双模式，同时在小红书出现大量“AI工具平替”笔记。你会怎么判断？",
+      "options": [
+        {
+          "key": "A",
+          "text": "AI工具市场太卷了，不值得关注",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "按次付费模式更灵活，说明用户对订阅制疲劳了",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "双模式说明市场正在分层——付费用户追求效率，平替用户追求性价比，中间存在“降级升级”的机会窗口",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "平替笔记说明这个工具不行了",
+          "score": 2
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 15,
+      "layer": "core",
+      "dimension": "pattern",
+      "subDimension": "传统规律识别",
+      "questionType": "choice",
+      "content": "你注意到某二三线城市突然出现多个新能源汽车品牌的直营店。以下推断中，你最可能认同哪个？",
+      "options": [
+        {
+          "key": "A",
+          "text": "这些城市消费升级，新能源汽车市场开始下沉",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "充电桩基础设施可能正在快速铺设",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "燃油车4S店会受到冲击",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "只是品牌扩张策略，没有特殊含义",
+          "score": 1
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 16,
+      "layer": "core",
+      "dimension": "pattern",
+      "subDimension": "传统规律识别",
+      "questionType": "choice",
+      "content": "当听到“年轻人不愿意生孩子”这个消息时，你的第一反应是什么？",
+      "options": [
+        {
+          "key": "A",
+          "text": "这是一个社会问题，与我无关",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "这会影响到哪些行业？教育？房地产？",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "立刻想到几个具体的投资方向",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "这只是短期现象，长期会反弹",
+          "score": 2
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 17,
+      "layer": "core",
+      "dimension": "pattern",
+      "subDimension": "数字规律识别",
+      "questionType": "choice",
+      "content": "你注意到自己关注的某个抖音账号突然爆了一条视频，以下哪种想法最符合你？",
+      "options": [
+        {
+          "key": "A",
+          "text": "运气好而已",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "内容创作者终于出圈了",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "这条视频踩中了什么算法机制？最近平台推什么类型内容？",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "跟我没关系，不关注",
+          "score": 0
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 18,
+      "layer": "core",
+      "dimension": "pattern",
+      "subDimension": "数字规律识别",
+      "questionType": "choice",
+      "content": "你使用小红书时，以下哪种情况最符合你？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只是看看推荐，对算法逻辑不感兴趣",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "开始注意到哪些内容容易获得更多曝光",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "有意识研究平台的流量规则，尝试利用规律",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "几乎不用这类平台",
+          "score": 0
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 19,
+      "layer": "core",
+      "dimension": "pattern",
+      "subDimension": "虚假模式识别",
+      "questionType": "choice",
+      "content": "你的一位创业朋友告诉你，他每次在签约前请客户吃饭，成功率都特别高。他总结出一套“饭局成功学”：必须选周二、必须点鱼、必须坐在客户右手边。你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "这是他的成功经验，值得学习借鉴",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "饭局确实有助于建立信任，但具体细节可能没那么重要",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "提醒他考虑“幸存者偏差”——失败的饭局他可能没统计，或者客户本来就有意向",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "建议他做个对照实验：下次不请吃饭，看成功率是否下降",
+          "score": 4
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 20,
+      "layer": "core",
+      "dimension": "pattern",
+      "subDimension": "虚假模式识别",
+      "questionType": "choice",
+      "content": "你注意到公司附近新开了一家精品咖啡店，开业3个月来生意一直很好。同时你观察到，来这家店消费的顾客大多是附近写字楼的白领，而且很多人穿着比较讲究。你的一位同事得出结论：“开精品咖啡店一定要选在写字楼附近，白领消费能力强。”你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "这个结论很有道理，选址确实很重要",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "可能是因果关系，但也可能是写字楼附近本来人流量就大",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "提醒他考虑“选择性偏差”——生意不好的咖啡店他可能没注意到，而且穿得好的人本来就更可能去精品店",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "样本量太小，3个月不足以得出结论",
+          "score": 3
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 21,
+      "layer": "core",
+      "dimension": "intuition",
+      "subDimension": "直觉输出",
+      "questionType": "choice",
+      "content": "遇到一个“看起来很好”的投资项目，各项数据都很好看，但你的直觉告诉你“哪里不对”。你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "相信数据，直觉可能不准确",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "继续深挖，找到直觉不对的证据",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "先暂停决策，24小时后再判断",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "相信直觉，直接放弃",
+          "score": 3
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 22,
+      "layer": "core",
+      "dimension": "intuition",
+      "subDimension": "直觉输出",
+      "questionType": "choice",
+      "content": "你正在考虑投资一个新项目，以下哪种情况最符合你的决策习惯？",
+      "options": [
+        {
+          "key": "A",
+          "text": "让投资顾问全权决定，我只负责出钱",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "听取多个朋友的意见，选择多数人支持的那个",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "自己做深入研究，综合各方信息后独立决策",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "如果是你熟悉的行业，你会凭经验快速判断；如果是陌生行业，你会花更多时间调研，但仍保留最终决策权",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "凭第一感觉，觉得对就投，不需要太多分析",
+          "score": 2
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 23,
+      "layer": "core",
+      "dimension": "intuition",
+      "subDimension": "系统校准",
+      "questionType": "choice",
+      "content": "面对一个完全陌生的商业领域的机会，你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "依靠直觉直接判断",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "放慢速度，大量收集信息再做决定",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "先用直觉快速筛选项，再深入分析",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "请教该领域的专家",
+          "score": 3
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 24,
+      "layer": "core",
+      "dimension": "intuition",
+      "subDimension": "系统校准",
+      "questionType": "choice",
+      "content": "你的一位合伙人坚持要在某个项目上“凭直觉”快速决策，而你的财务总监要求先做详细的市场调研和财务模型。项目窗口期只有两周，错过就要等半年。你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "支持合伙人，商业机会不等人，先干了再说",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "支持财务总监，没有数据支撑的决策太冒险",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "提议折中：合伙人凭直觉判断方向，财务总监在3天内做关键数据验证，然后综合决策",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "建议先小规模试水，用最小成本验证直觉，再决定是否全力投入",
+          "score": 4
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 25,
+      "layer": "core",
+      "dimension": "intuition",
+      "subDimension": "直觉偏差识别",
+      "questionType": "choice",
+      "content": "回顾你过去的商业决策，你认为你的直觉准确率如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "经常出错，不敢相信直觉",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "还可以，但需要数据验证",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "相当准确，是我重要的决策依据",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "因事而异，有些领域准，有些不准",
+          "score": 5
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 26,
+      "layer": "core",
+      "dimension": "intuition",
+      "subDimension": "直觉偏差识别",
+      "questionType": "choice",
+      "content": "你最近连续成功投资了两个新能源项目，都获得了不错的回报。现在第三个新能源项目找上门来，条件看起来也不错。你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "这是风口，连续成功说明我判断准确，应该加大投入",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "前两个成功可能是因为行业整体上涨，第三个需要独立评估",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "主动寻找反例：看看最近有没有失败的新能源投资案例，分析原因",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "凭感觉，觉得对就投，不想太多",
+          "score": 1
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 27,
+      "layer": "core",
+      "dimension": "risk",
+      "subDimension": "常规风险评估",
+      "questionType": "choice",
+      "content": "面对一个“成功率约30%，但成功后回报10倍”的机会，你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "风险太高，放弃",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "需要更多信息才能判断",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "愿意投入，但会控制投入金额",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "立即投入全部资源博一把",
+          "score": 0
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 28,
+      "layer": "core",
+      "dimension": "risk",
+      "subDimension": "常规风险评估",
+      "questionType": "choice",
+      "content": "你如何定义“可接受的风险”？",
+      "options": [
+        {
+          "key": "A",
+          "text": "失败后不会影响基本生活的风险",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "有超过50%成功概率的风险",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "经过充分论证的风险",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "回报远大于风险的风险",
+          "score": 5
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 29,
+      "layer": "core",
+      "dimension": "risk",
+      "subDimension": "极端风险应对",
+      "questionType": "choice",
+      "content": "你所在城市的政府突然宣布：从下月起，所有餐饮商家必须接入政府指定的外卖平台，佣金统一上调至25%。你是一家餐饮连锁的老板，目前外卖占你营收的40%。你的两位同行朋友分别做出了反应：\n老王：连夜开会，研究自建配送团队和私域流量，计划3个月内把外卖占比降到20%\n老李：认为政策执行有难度，先观望，做了两手准备——备了3个月现金流，同时让团队研究对策\n你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "跟老李一样，观望为主，备好现金流应对",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "跟老王一样，立即行动降低对外卖平台的依赖",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "老王和老李的方式各有道理，结合两者：短期备现金流保生存，中期自建渠道降依赖",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "政策不一定落地，先不变",
+          "score": 1
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 30,
+      "layer": "core",
+      "dimension": "risk",
+      "subDimension": "极端风险应对",
+      "questionType": "choice",
+      "content": "2020年疫情爆发时，你的一位同行因为提前布局了线上业务，不仅没受损，反而业绩翻倍。现在有人说“疫情这种黑天鹅无法预测，他的成功只是运气好”。你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "同意，黑天鹅确实无法预测，他的成功有运气成分",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "他的成功在于提前布局了线上，这说明他有前瞻性，不只是运气",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "思考：如何在业务中设计“冗余”和“灵活性”，让极端事件发生时能快速切换",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "关注他的线上布局策略，但认为这只是个案，不适合复制",
+          "score": 4
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 31,
+      "layer": "core",
+      "dimension": "risk",
+      "subDimension": "风险定价能力",
+      "questionType": "choice",
+      "content": "你评估了三个项目，数据如下：\n项目A：预期回报20万，成功率70%，失败则亏掉全部投入\n项目B：预期回报50万，成功率40%，失败则亏掉全部投入\n项目C：预期回报100万，成功率15%，失败则亏掉全部投入\n你会优先考虑哪个项目？",
+      "options": [
+        {
+          "key": "A",
+          "text": "项目C，回报最高，值得博一把",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "项目B，回报和风险比较均衡",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "项目A，成功率高，风险可控",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "综合考虑：A的安全垫最大（预期损失最小），先投A验证模式，再用利润投B或C",
+          "score": 5
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 32,
+      "layer": "core",
+      "dimension": "risk",
+      "subDimension": "风险定价能力",
+      "questionType": "choice",
+      "content": "你如何评估一个高风险项目的价值？",
+      "options": [
+        {
+          "key": "A",
+          "text": "用高回报来补偿高风险，敢于冒险",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "设计止损条款，确保最大损失可控后再考虑回报",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "主要看项目方的包装和故事",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "等待风险降低后再决定",
+          "score": 3
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 33,
+      "layer": "core",
+      "dimension": "insight",
+      "subDimension": "传统需求洞察",
+      "questionType": "choice",
+      "content": "一位老板抱怨“招聘太难了，工资给高了不划算，给低了招不到人”。你认为他的真实痛点可能是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "工资预算不够",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "公司吸引力不足",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "招聘渠道不对",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "核心是“不知道如何让候选人看到岗位的完整价值”",
+          "score": 5
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 34,
+      "layer": "core",
+      "dimension": "insight",
+      "subDimension": "传统需求洞察",
+      "questionType": "choice",
+      "content": "某在线教育平台发现：用户收藏了很多课程，但实际完成率只有15%。老板要求你分析原因。你认为最重要的原因是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "课程内容不够吸引人",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "用户时间有限，坚持不下去",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "“收藏”满足了用户的焦虑，“学习”才能满足成长需求——这是两种不同的用户心理",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "课程定价太高",
+          "score": 1
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 35,
+      "layer": "core",
+      "dimension": "insight",
+      "subDimension": "数字需求洞察",
+      "questionType": "choice",
+      "content": "你负责运营一个电商店铺，发现某款产品的加购率（加入购物车）很高，但最终付款率很低。你会首先分析什么？",
+      "options": [
+        {
+          "key": "A",
+          "text": "产品详情页的文案和图片",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "客服聊天记录，看用户询问了什么",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "竞品价格和用户评价",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "综合分析：从用户点击路径、加购时间点、放弃环节等多维度数据",
+          "score": 5
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 36,
+      "layer": "core",
+      "dimension": "insight",
+      "subDimension": "数字需求洞察",
+      "questionType": "choice",
+      "content": "你注意到某短视频账号的粉丝增长停滞，但互动率（点赞/评论/转发）反而上升。这意味着什么？",
+      "options": [
+        {
+          "key": "A",
+          "text": "粉丝买量，质量下降",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "内容质量提升了",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "可能是算法推荐逻辑变化，或者内容触达了更精准但更小众的群体",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "没什么特别含义",
+          "score": 1
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 37,
+      "layer": "core",
+      "dimension": "insight",
+      "subDimension": "需求演化预判",
+      "questionType": "choice",
+      "content": "你判断一个需求是否“真实存在”的主要依据是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "市场上是否已经有类似的解决方案",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "目标用户是否愿意付费",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "用户访谈中是否被高频提及",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "目标用户是否已经在用替代方案",
+          "score": 5
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 38,
+      "layer": "core",
+      "dimension": "insight",
+      "subDimension": "需求演化预判",
+      "questionType": "choice",
+      "content": "你注意到“银发经济”成为热词，60岁以上人群消费增速加快。你的反应是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "这是人口老龄化的必然趋势，关注即可",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "思考哪些现有产品/服务需要针对老年人优化",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "深入分析：老年人具体有哪些未被满足的需求？哪些是新增需求，哪些是需求迁移？",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "觉得这是大企业的机会，与我无关",
+          "score": 1
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 39,
+      "layer": "aiCollaboration",
+      "dimension": "aiCollaboration",
+      "subDimension": "数据素养",
+      "questionType": "choice",
+      "content": "AI工具给你生成了一份竞品分析报告，显示“某竞品的用户满意度高达95%”。你注意到报告没有说明样本量和调研方法。你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "95%的满意度很高，这个数据可以作为参考",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "让AI补充样本量和调研方法的信息",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "质疑这个数据：样本量多大？是随机抽样还是自愿填写？调研问题是否中立？",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "不用这个数据，找其他来源验证",
+          "score": 3
+        }
+      ],
+      "version": "full"
+    },
+    {
+      "id": 40,
+      "layer": "aiCollaboration",
+      "dimension": "aiCollaboration",
+      "subDimension": "数据素养",
+      "questionType": "choice",
+      "content": "你公司APP的日活(DAU)数据下降了10%，但老板问原因。你手头有：①近30天的DAU曲线 ②用户留存数据 ③近一周的版本更新记录 ④竞品同期数据。你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "先看近30天的DAU曲线，找出下降开始的具体时间点",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "对比版本更新记录，看下降是否与新版本发布时间吻合",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "同时看多个维度：时间点、用户群体、版本、竞品，交叉分析找关联",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "让AI工具分析这些数据，直接给结论",
+          "score": 2
+        }
+      ],
+      "version": "full"
+    },
+    {
+      "id": 41,
+      "layer": "aiCollaboration",
+      "dimension": "aiCollaboration",
+      "subDimension": "AI协同能力",
+      "questionType": "choice",
+      "content": "你的公司正在制定明年的市场策略，团队提出了两个方案：\n方案A：让AI分析过去3年的销售数据，生成策略建议，团队审核后执行\n方案B：团队先基于经验提出策略方向，再用AI验证数据支撑，最后综合决策\n你会选择哪个方案？",
+      "options": [
+        {
+          "key": "A",
+          "text": "方案A，AI数据分析更客观，效率更高",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "方案B，人的战略判断在前，AI验证在后，分工更合理",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "两个方案结合：AI先分析，人再判断，最后AI验证",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "都不用，靠团队经验讨论决定",
+          "score": 1
+        }
+      ],
+      "version": "full"
+    },
+    {
+      "id": 42,
+      "layer": "aiCollaboration",
+      "dimension": "aiCollaboration",
+      "subDimension": "AI协同能力",
+      "questionType": "choice",
+      "content": "AI给你分析了一份市场报告，建议你“重点投入短视频赛道，因为行业增长率超过50%”。你注意到这个数据来自某咨询公司2023年的报告，而该咨询公司主要客户正是短视频平台。你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据来源有问题，但这不影响分析结论的合理性",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "重新让AI用其他数据源验证这个结论",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "分析AI的推理链条，看“增长率50%”是否真的是决策的关键因素，同时质疑数据来源",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "AI的分析有道理，但数据来源存疑，暂时搁置这个建议",
+          "score": 3
+        }
+      ],
+      "version": "full"
+    },
+    {
+      "id": 43,
+      "layer": "aiCollaboration",
+      "dimension": "aiCollaboration",
+      "subDimension": "算法洞察",
+      "questionType": "choice",
+      "content": "你发布的一条产品测评视频突然获得100万播放，而你之前的内容平均只有5000播放。你注意到这条视频的完播率（看完视频的比例）是65%，而你之前的内容完播率平均是45%。同时，评论区有很多人问“在哪里买”。你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "这条视频内容做得好，终于出圈了",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "分析这条视频和前几条有什么不同：标题、封面、发布时间、内容结构",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "不仅分析内容差异，还研究平台近期的算法调整，以及“购买意向”评论是否意味着被推送到了精准人群",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "趁热打铁，立刻发布更多类似内容，抓住机会",
+          "score": 2
+        }
+      ],
+      "version": "full"
+    },
+    {
+      "id": 44,
+      "layer": "aiCollaboration",
+      "dimension": "aiCollaboration",
+      "subDimension": "人机冲突处理",
+      "questionType": "choice",
+      "content": "AI分析建议你“应该降价促销来提升销量”，但你的直觉告诉你“降价会损害品牌定位，应该坚持品质路线”。你检查AI的分析逻辑，发现它主要基于“价格弹性模型”，但没有考虑你的品牌定位和长期客户价值。你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "AI的数据模型更客观，按建议降价",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "坚持直觉，品牌定位比短期销量更重要",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "让AI重新分析，加入“品牌定位”和“客户终身价值”这两个变量，再看结论",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "折中方案：小幅降价测试，同时观察品牌认知变化",
+          "score": 4
+        }
+      ],
+      "version": "full"
+    },
+    {
+      "id": 45,
+      "layer": "aiCollaboration",
+      "dimension": "aiCollaboration",
+      "subDimension": "算法洞察",
+      "questionType": "choice",
+      "content": "你发现自己发布的内容在平台上被限流了（播放量从平均1万降到500）。你注意到：①这条内容包含“最优惠”“绝对有效”等词汇 ②发布时间是凌晨2点 ③近期平台在整顿营销类内容。你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "平台针对我，换个号重新发",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "删除“最优惠”等敏感词，修改后重发",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "不仅修改敏感词，还分析近期被限流内容的共同特征，调整发布时间和内容策略",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "放弃这个平台，换其他平台发布",
+          "score": 2
+        }
+      ],
+      "version": "full"
+    },
+    {
+      "id": 46,
+      "layer": "aiCollaboration",
+      "dimension": "aiCollaboration",
+      "subDimension": "人机冲突处理",
+      "questionType": "choice",
+      "content": "你让AI生成了一份商业计划书，但你发现其中有一个关键数据错误，你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "重新生成一份完整的计划书",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "直接修改数据，其他部分保留",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "自己重新撰写整个部分",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "结合AI的框架和自己的思考，全面修正",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "分析AI出错的原因，调整提示词后重新生成，再结合自己的思考修正",
+          "score": 5
+        }
+      ],
+      "version": "full"
+    },
+    {
+      "id": 47,
+      "layer": "behavior",
+      "dimension": "behavior",
+      "subDimension": "机会识别行为",
+      "questionType": "choice",
+      "content": "回顾过去1年，你从注意到某个商业信号到采取行动的频率是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "经常注意到，但很少行动",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "有时注意到，有时行动",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "经常注意到并评估，少数付诸行动",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "几乎每次都会认真评估并有所行动",
+          "score": 5
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 48,
+      "layer": "behavior",
+      "dimension": "behavior",
+      "subDimension": "风险承担行为",
+      "questionType": "choice",
+      "content": "过去3年，你承担过几次较大金额的商业风险决策（如投资、创业、新业务）？",
+      "options": [
+        {
+          "key": "A",
+          "text": "0次",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "1次",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "2-3次",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "4次以上",
+          "score": 5
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 49,
+      "layer": "behavior",
+      "dimension": "behavior",
+      "subDimension": "直觉决策行为",
+      "questionType": "choice",
+      "content": "当一个决定需要在24小时内做出时，你通常会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "放弃或推迟决定",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "广泛收集信息后决定",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "结合有限信息和直觉做出判断",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "相信直觉，快速决策",
+          "score": 5
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 50,
+      "layer": "growth",
+      "dimension": "growth",
+      "subDimension": "学习敏捷性",
+      "questionType": "choice",
+      "content": "你去年投资的一个项目失败了，损失了50万。回顾时发现，当时你主要依据“朋友推荐”和“行业趋势”做了决策，但没有深入调研目标客户的真实需求。现在有一个类似的新机会出现，朋友再次推荐。你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "上次是运气不好，这次应该能成，再试一次",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "上次失败是因为没调研客户需求，这次我会重点验证需求",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "朋友推荐的项目都不靠谱，以后不再考虑",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "上次失败是因为时机不对，这次等更明确的信号再决定",
+          "score": 3
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 51,
+      "layer": "growth",
+      "dimension": "growth",
+      "subDimension": "反馈整合",
+      "questionType": "choice",
+      "content": "你新推出的产品上线后，收到了三类反馈：①10%的老客户抱怨“新功能太复杂，不如旧版好用” ②30%的新客户表示“功能很强大，但学习成本有点高” ③60%的用户没有明确反馈。你的产品经理建议“继续优化新功能，因为大部分用户没抱怨”。你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "同意产品经理，大部分用户没抱怨说明方向是对的",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "重视老客户的抱怨，考虑保留旧版作为选项",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "不仅看反馈比例，还要分析：老客户为什么抱怨？新功能是否真的解决了他们的痛点？",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "新功能确实复杂，简化界面设计",
+          "score": 3
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 52,
+      "layer": "growth",
+      "dimension": "growth",
+      "subDimension": "经验沉淀",
+      "questionType": "choice",
+      "content": "你刚刚完成一个重要的商业谈判，结果比预期好，成功争取到了更有利的付款条款。谈判结束后，你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "庆祝一下，然后准备下一个项目",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "简单回想一下哪些话起了作用，记住下次再用",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "记录关键对话节点：对方在什么情况下松口？我做了什么推动？",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "跟团队分享成功经验，让大家学习",
+          "score": 4
+        }
+      ],
+      "version": "both"
+    },
+    {
+      "id": 53,
+      "layer": "growth",
+      "dimension": "growth",
+      "subDimension": "成长型思维",
+      "questionType": "choice",
+      "content": "你的一位创业朋友，连续两个项目都失败了。他说：“我可能不适合创业，商业嗅觉这种东西是天生的，我没有这个天赋。”你会？",
+      "options": [
+        {
+          "key": "A",
+          "text": "同意他，创业确实需要天赋，不是每个人都适合",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "安慰他，运气不好而已，再试一次可能会成功",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "跟他一起分析：前两次失败的具体原因是什么？哪些是可以通过学习避免的？",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "建议他先打工积累经验，等时机成熟再创业",
+          "score": 4
+        }
+      ],
+      "version": "both"
+    }
+  ]
+}
